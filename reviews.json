@@ -1,0 +1,291 @@
+[
+  {
+    "id": 1,
+    "username": "Sheng Yu",
+    "purchaseDate": "12/01/2026",
+    "comment": "GIFT",
+    "rating": 5,
+    "liked": 4,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": [
+      "https://feefo.laurenttimepieces.com/assets/pics/3.jpg",
+      "https://feefo.laurenttimepieces.com/assets/pics/3-3.jpg",
+      "https://feefo.laurenttimepieces.com/assets/pics/3-33.jpg",
+      "https://feefo.laurenttimepieces.com/assets/pics/3-333.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "username": "Sheng Yu",
+    "purchaseDate": "12/01/2026",
+    "comment": "GIFT",
+    "rating": 5,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": []
+  },
+  {
+    "id": 3,
+    "username": "Sheng Yu",
+    "purchaseDate": "12/01/2026",
+    "comment": "GIFT",
+    "rating": 5,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": []
+  },
+  {
+    "id": 4,
+    "username": "Sheng Yu",
+    "purchaseDate": "12/01/2026",
+    "comment": "GIFT",
+    "rating": 5,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": [
+      "https://feefo.laurenttimepieces.com/assets/pics/5.jpg",
+      "https://feefo.laurenttimepieces.com/assets/pics/5-5.jpg",
+      "https://feefo.laurenttimepieces.com/assets/pics/5-55.jpg",
+      "https://feefo.laurenttimepieces.com/assets/pics/5-555.jpg",
+      "https://feefo.laurenttimepieces.com/assets/pics/5-5555.jpg",
+      "https://feefo.laurenttimepieces.com/assets/pics/5-55555.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "username": "Sheng Yu",
+    "purchaseDate": "12/01/2026",
+    "comment": "GIFT",
+    "rating": 5,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": ["https://feefo.laurenttimepieces.com/assets/pics/7.jpg"]
+  },
+
+  {
+    "id": 6,
+    "username": "Cindy L.",
+    "purchaseDate": "21/07/2025",
+    "comment": "Just wanted to highlight that I received amazing service from Laurent over the weekend. I had some reservations but communication was excellent and meeting went as expected. Top notch service! Thank you Laurent",
+    "rating": 5,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": []
+  },
+  {
+    "id": 7,
+    "username": "Bharat Singh",
+    "purchaseDate": "26/06/2025",
+    "comment": "Legit! Highly recommended service.",
+    "rating": 5,
+    "liked": 1,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": []
+  },
+  {
+    "id": 8,
+    "username": "Clyde D.",
+    "purchaseDate": "11/06/2025",
+    "comment": "Laurent took the time to answer all of my queries and is very knowledgeable and helpful. Great experience in dealing with him.",
+    "rating": 5,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": []
+  },
+  {
+    "id": 9,
+    "username": "Ryan J.",
+    "purchaseDate": "31/03/2025",
+    "comment": "Laurent is very friendly & professional in his advice. Very pleased with his service & my new watch. Will definitely return if I intend to purchase other models in future.",
+    "rating": 5,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": []
+  },
+  {
+    "id": 10,
+    "username": "Grace YT",
+    "purchaseDate": "19/03/2025",
+    "comment": "Excellent service from Laurent. Wonderful experience. Thank you so much. Really appreciate the kind service",
+    "rating": 5,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": []
+  },
+  {
+    "id": 11,
+    "username": "Hao Ze",
+    "purchaseDate": "04/02/2025",
+    "comment": "After months of trying to put my name on a list for a Nautilus, I got it much faster than I ever expected. Huge thanks to Laurent for making it happen, truly a first-class experience! Very much recommended!",
+    "rating": 5,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": [
+      "https://feefo.laurenttimepieces.com/assets/pics/4.jpg",
+      "https://feefo.laurenttimepieces.com/assets/pics/4-4.jpg"
+    ]
+  },
+  {
+    "id": 12,
+    "username": "Eugene Chan",
+    "purchaseDate": "15/10/2024",
+    "comment": "Everything good",
+    "rating": 5,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": []
+  },
+  {
+    "id": 13,
+    "username": "Adrian Lee",
+    "purchaseDate": "03/09/2024",
+    "comment": "Smooth transaction with Laurent. I got a Richard Mille, it’s legit. The only downside was the limited payment option, I would have preferred another method.",
+    "rating": 4,
+    "liked": 2,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": []
+  },
+  {
+    "id": 14,
+    "username": "Benjamin G.",
+    "purchaseDate": "17/05/2024",
+    "comment": "Got my dream Aquanaut through Laurent. The verification process reassured me. Very good deal, I recommended to my friend who got similar experience. Thank you very much!",
+    "rating": 5,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": [
+      "https://feefo.laurenttimepieces.com/assets/pics/2.jpg",
+      "https://feefo.laurenttimepieces.com/assets/pics/2-2.jpg",
+      "https://feefo.laurenttimepieces.com/assets/pics/2-22.jpg",
+      "https://feefo.laurenttimepieces.com/assets/pics/2-222.jpg",
+      "https://feefo.laurenttimepieces.com/assets/pics/2-2222.jpg"
+    ]
+  },
+  {
+    "id": 15,
+    "username": "Shawn",
+    "purchaseDate": "21/03/2024",
+    "comment": "Laurent is trustworthy and professional. Bought a 5712 in MBS shop as promised. I waited for 3 weeks for the meeting but it was worth the wait. Thank you",
+    "rating": 5,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": []
+  },
+  {
+    "id": 16,
+    "username": "Darren Tan",
+    "purchaseDate": "15/03/2024",
+    "comment": "My 1st Aquanaut, thanks Laurent.",
+    "rating": 5,
+    "liked": 1,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": ["https://feefo.laurenttimepieces.com/assets/pics/8.jpg"]
+  },
+  {
+    "id": 17,
+    "username": "Nicholas Ng",
+    "purchaseDate": "16/01/2024",
+    "comment": "Got a Patek from Laurent. He’s professional, reliable, and ensures everything is verified. I felt comfortable throughout the entire process.",
+    "rating": 5,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": []
+  },
+  {
+    "id": 18,
+    "username": "Jason",
+    "purchaseDate": "13/11/2023",
+    "comment": "Best dealer in sg, all perfect",
+    "rating": 5,
+    "liked": 1,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": []
+  },
+  {
+    "id": 19,
+    "username": "Samuel W.",
+    "purchaseDate": "11/09/2023",
+    "comment": "If you’re buying PATEK in SG, Laurent is the guy. Professional, efficient, passionnate and very human. Very different experience from other dealers. My new watch is stunning, looking forward for new deals!",
+    "rating": 5,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": ["https://feefo.laurenttimepieces.com/assets/pics/1.jpg"]
+  },
+  {
+    "id": 20,
+    "username": "Daniel",
+    "purchaseDate": "04/09/2023",
+    "comment": "Great service from Laurent. Met at the ION Orchard outlet and everything no fuss, just wish the process of arranging a meeting was faster.",
+    "rating": 4,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": []
+  },
+  {
+    "id": 21,
+    "username": "Marcus Chua",
+    "purchaseDate": "14/06/2023",
+    "comment": "Laurent is reliable, and the Patek I bought was available as promised. Communication was not the best and it took longer than expected to finalize the transaction. Great overall, but not perfect.",
+    "rating": 3,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": []
+  },
+  {
+    "id": 22,
+    "username": "Hao Wei",
+    "purchaseDate": "14/12/2022",
+    "comment": "Perfect, highly recommend.",
+    "rating": 5,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": []
+  },
+  {
+    "id": 23,
+    "username": "Goh Z.",
+    "purchaseDate": "16/05/2022",
+    "comment": "Smooth deal!",
+    "rating": 5,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": []
+  },
+  {
+    "id": 24,
+    "username": "Mun H.",
+    "purchaseDate": "07/02/2021",
+    "comment": "very professional service, very helpul",
+    "rating": 5,
+    "liked": 0,
+    "shared": 0,
+    "shareLinks": "https://www.facebook.com",
+    "images": [
+      "https://feefo.laurenttimepieces.com/assets/pics/6.jpg",
+      "https://feefo.laurenttimepieces.com/assets/pics/6-6.jpg"
+    ]
+  }
+]
